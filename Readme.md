@@ -129,4 +129,3 @@ The final cell also generates a high-resolution (`500 dpi`) plot of 200 sample G
 * **European Exercise**: Both models price European-style options exercised only at maturity.
 * **Day-Count Convention**: Time to maturity $T$ uses calendar days divided by `365`, whereas volatility annualization and Monte Carlo step counts use `252` trading days per year.
 * **Standard Error Basis**: The notebook computes standard error on undiscounted payoffs (`np.std(payoff) / np.sqrt(sim)`).
-* **Stochastic Variance**: No fixed random seed is set for `np.random.standard_normal`, so Monte Carlo prices will vary slightly across runs.
