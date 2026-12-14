@@ -127,5 +127,4 @@ The final cell also generates a high-resolution (`500 dpi`) plot of 200 sample G
 
 * **Constant Rates & Volatility**: Risk-free rate (6%), dividend yield (1.3%), and historical volatility are treated as constant over the option's life; market-implied volatility (volatility smile/skew) is not modeled.
 * **European Exercise**: Both models price European-style options exercised only at maturity.
-* **Day-Count Convention**: Time to maturity $T$ uses calendar days divided by `365`, whereas volatility annualization and Monte Carlo step counts use `252` trading days per year.
 * **Standard Error Basis**: The notebook computes standard error on undiscounted payoffs (`np.std(payoff) / np.sqrt(sim)`).
